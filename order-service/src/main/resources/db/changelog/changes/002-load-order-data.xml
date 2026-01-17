@@ -15,6 +15,7 @@
             <column name="status" type="STRING"/>
             <column name="order_date" type="TIMESTAMP"/>
         </loadData>
+        <sql>ALTER TABLE product_order ALTER COLUMN order_id RESTART WITH 11</sql>
     </changeSet>
 
 </databaseChangeLog>
