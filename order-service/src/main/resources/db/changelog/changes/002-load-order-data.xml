@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+
+    <changeSet id="002" author="dev">
+        <loadData
+                file="db/changelog/data/order-data.csv"
+                tableName="product_order">
+            <column name="order_id" type="NUMERIC"/>
+            <column name="product_id" type="NUMERIC"/>
+            <column name="quantity" type="NUMERIC"/>
+            <column name="status" type="STRING"/>
+            <column name="order_date" type="TIMESTAMP"/>
+        </loadData>
+    </changeSet>
+
+</databaseChangeLog>
